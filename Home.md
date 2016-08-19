@@ -1,1 +1,1 @@
-This repro requires [Git Large File Storage](https://git-lfs.github.com/)
+This repo contains the media for the [DirectXMesh](https://github.com/Microsoft/DirectXMesh) [test suite](https://github.com/walbourn/directxmeshtest) 
