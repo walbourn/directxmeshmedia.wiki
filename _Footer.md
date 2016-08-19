@@ -1,1 +1,1 @@
-This repro contains a test data from various sources, and thus is subject to various third-party copyright limitations.
+This repro contains test data from various sources, and thus is subject to various third-party copyright limitations.
